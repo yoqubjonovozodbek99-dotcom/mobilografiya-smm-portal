@@ -1,0 +1,4 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export default function SectionPage({ section }) {
+    return (_jsxs("section", { className: "page-section", children: [_jsxs("div", { className: "section-header", children: [_jsx("p", { className: "eyebrow", children: section.pageTitle }), _jsx("h2", { children: section.pageSubtitle })] }), _jsx("article", { className: "content-block", children: _jsx("p", { children: section.intro }) }), _jsx("div", { className: "topic-grid", children: section.topics.map((topic) => (_jsxs("article", { className: "topic-card", children: [_jsx("h4", { children: topic.title }), _jsx("p", { children: topic.description }), _jsx("ul", { children: topic.bullets.map((bullet, index) => (_jsx("li", { children: bullet }, `${topic.title}-${index}`))) })] }, topic.title))) })] }));
+}

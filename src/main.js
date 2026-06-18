@@ -1,0 +1,13 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import App from './App';
+import HomePage from './pages/HomePage';
+import MobilographyPage from './pages/MobilographyPage';
+import SMMPage from './pages/SMMPage';
+import EditingPage from './pages/EditingPage';
+import AppsPage from './pages/AppsPage';
+import PracticePage from './pages/PracticePage';
+import './styles.css';
+ReactDOM.createRoot(document.getElementById('root')).render(_jsx(React.StrictMode, { children: _jsx(BrowserRouter, { children: _jsx(Routes, { children: _jsxs(Route, { path: "/", element: _jsx(App, {}), children: [_jsx(Route, { index: true, element: _jsx(HomePage, {}) }), _jsx(Route, { path: "mobilografiya", element: _jsx(MobilographyPage, {}) }), _jsx(Route, { path: "smm", element: _jsx(SMMPage, {}) }), _jsx(Route, { path: "montaj", element: _jsx(EditingPage, {}) }), _jsx(Route, { path: "ilovalar", element: _jsx(AppsPage, {}) }), _jsx(Route, { path: "mashqlar", element: _jsx(PracticePage, {}) })] }) }) }) }));
